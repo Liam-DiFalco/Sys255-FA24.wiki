@@ -1,1 +1,1 @@
-bumpstop
+**[LAB-01 Firewall and Workstation Config](https://docs.google.com/document/d/1XXNG0PXxoecm0cozoorrvwEPA0YBatMdtx2M_uODAfU/edit?usp=sharing)**
