@@ -1,1 +1,1 @@
-[Lab 01 tech journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-for-Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)
+**[Lab 01 tech journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-for-Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)**
