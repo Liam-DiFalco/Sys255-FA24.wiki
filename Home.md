@@ -2,7 +2,6 @@
 
 ## This github is dedicated for the tech journals and archiving the assignments.
 
-***
 
 **[Tech Journals](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-Home-Page)**
 
