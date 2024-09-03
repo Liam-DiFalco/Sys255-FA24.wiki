@@ -1,6 +1,6 @@
 ## Tech Journal for Lab 01 - Virtual Firewall and Windows 10 Configuration
 
-**### Introduction**
+### **Introduction**
 
 This lab initiated the foundational setup of a small enterprise network within a virtualized environment using VMWare vSphere. The primary objectives were to configure a PfSense firewall to manage and route network traffic between isolated local networks and to establish a secure, internet-connected Windows 10 workstation. These configurations are critical as they form the core infrastructure for subsequent labs focusing on network security and management.
 Detailed Configuration Process
@@ -31,7 +31,7 @@ The second part of the lab focused on preparing a Windows 10 virtual machine to 
     Connectivity and Final Validation:
         After configuring the firewall and workstation, the final step was to validate connectivity. This involved testing the ability of the Windows 10 machine to access external websites, confirming that the firewall was correctly routing traffic between the LAN and the WAN. Additionally, security settings were checked to ensure that communication was occurring over HTTPS, with no unnecessary services running that could compromise the system.
 
-**### Conclusion**
+### **Conclusion**
 
 This lab was a critical first step in building a secure, functional network environment. The successful configuration of the PfSense firewall and Windows 10 workstation provides a solid foundation for future labs, where more advanced networking and security concepts will be explored. The lab emphasized the importance of meticulous configuration and validation to ensure network integrity and reliability.
 
