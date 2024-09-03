@@ -18,7 +18,7 @@ The first task involved setting up the PfSense firewall, which serves as the gat
     Firewall Rules and Basic Security Setup:
         Though detailed firewall rules were not the focus of this lab, initial security configurations were made, including disabling unnecessary services and setting up DNS servers (8.8.8.8 and 1.1.1.1) for reliable name resolution.
 
-2. Windows 10 Workstation (wks01) Configuration
+**2. Windows 10 Workstation (wks01) Configuration**
 
 The second part of the lab focused on preparing a Windows 10 virtual machine to operate within the newly configured network environment:
 
@@ -31,7 +31,7 @@ The second part of the lab focused on preparing a Windows 10 virtual machine to 
     Connectivity and Final Validation:
         After configuring the firewall and workstation, the final step was to validate connectivity. This involved testing the ability of the Windows 10 machine to access external websites, confirming that the firewall was correctly routing traffic between the LAN and the WAN. Additionally, security settings were checked to ensure that communication was occurring over HTTPS, with no unnecessary services running that could compromise the system.
 
-Conclusion
+**### Conclusion**
 
 This lab was a critical first step in building a secure, functional network environment. The successful configuration of the PfSense firewall and Windows 10 workstation provides a solid foundation for future labs, where more advanced networking and security concepts will be explored. The lab emphasized the importance of meticulous configuration and validation to ensure network integrity and reliability.
 
