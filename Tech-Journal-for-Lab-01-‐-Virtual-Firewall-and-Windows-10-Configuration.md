@@ -2,7 +2,7 @@
 
 ### **Introduction**
 
-This lab initiated the foundational setup of a small enterprise network within a virtualized environment using VMWare vSphere. The primary objectives were to configure a PfSense firewall to manage and route network traffic between isolated local networks and to establish a secure, internet-connected Windows 10 workstation. These configurations are critical as they form the core infrastructure for subsequent labs focusing on network security and management.
+This lab initiated the foundational setup of a small enterprise network within a virtualized environment using VMWare vSphere. The primary objectives were to configure a PfSense firewall to manage and route network traffic between local networks and to establish an internet-connected computer. 
 Detailed Configuration Process
 
 **1. PfSense Firewall (fw01) Configuration**
