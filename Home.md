@@ -1,3 +1,5 @@
 Welcome to the Sys255-FA24 wiki!
 
-Tech Journals
+**[Tech Journals](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-Home-Page)**
+
+Assignments
