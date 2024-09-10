@@ -29,7 +29,7 @@ After another reboot, the server now acts as the domain controller, and you will
 
 **Local DNS Configuration:** After AD DS is promoted, the DNS server will be configured to point to the local loopback address (127.0.0.1). DNS queries that cannot be resolved locally are forwarded to fw01, which relays them to external DNS servers.
 
-**Creating DNS Records:** To enhance internal name resolution, a DNS record for fw01 is created. This is done by adding a host (A) record in the forward lookup zone for fw01.yourname.local, associating it with IP 10.0.5.2. A pointer (PTR) record is also created for reverse DNS lookup.
+**Creating DNS Records:** To enhance internal name resolution, a DNS record for fw01 is created. This is done by adding a host (A) record in the forward lookup zone for fw01.liam.local, associating it with IP 10.0.5.2. A pointer (PTR) record is also created for reverse DNS lookup.
 
 **Reverse DNS Setup:** A reverse lookup zone for the 10.0.5.0/24 network is added. This allows reverse DNS queries, where IP addresses can be resolved back to hostnames. Add a PTR record for both fw01 and ad01, ensuring the reverse lookup functionality is operational.
 
@@ -45,4 +45,4 @@ After another reboot, the server now acts as the domain controller, and you will
 
 **Verification:** After configuring the DNS, test the domain's DNS resolution by pinging the domain and its resources. You should be able to perform reverse lookups and ping domain names for both fw01 and ad01.
 
-**Joining the Domain:** Rename the workstation to wks01-yourname and proceed to join the liam.local domain using the domain administrator account created earlier. After the machine reboots, log in using the non-privileged domain account (liam.local).
+**Joining the Domain:** Rename the workstation to wks01-liam and proceed to join the liam.local domain using the domain administrator account created earlier. After the machine reboots, log in using the non-privileged domain account (liam.local).
