@@ -12,7 +12,7 @@ This lab was a simple instructions to setup and network a non-GUI linux box.
 
 * Then testing ssh on windows
 
-`**ssh username@domainname**`
+**ssh username@domainname**
 
 ## Tech Journal Challenge
 ### Find three new linux commands/tools
