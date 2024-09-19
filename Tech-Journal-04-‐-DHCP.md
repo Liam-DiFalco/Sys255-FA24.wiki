@@ -81,8 +81,6 @@ To understand DHCP better, I captured DHCP packets using Wireshark. Here are thr
         Wireshark Filter: bootp.type == 5
         Analysis: Confirms the lease details and finalizes the IP address assignment. This packet is sent by the server to the client, confirming that the IP address has been successfully assigned and the client can now use it.
 
-Conclusion
+**Conclusion**
 
-This lab demonstrates the importance of DHCP in network management and provides hands-on experience with configuring DHCP services on Rocky Linux. The Wireshark analysis offers insights into the DHCP packet exchange process, enhancing our understanding of network protocols.
-
-Would you like to explore any specific part of this lab further or need help with another topic?
+This lab was a guide on how to setup a DHCP server on a network using a GUI-less linux box.
