@@ -59,7 +59,7 @@ In this lab, we explore DHCP, a service that automatically assigns IP addresses 
 
 **Wireshark Analysis**
 
-To understand DHCP better, we will capture and analyze DHCP packets using Wireshark. Here are three key items related to DHCP and their packet analysis:
+To understand DHCP better, I captured DHCP packets using Wireshark. Here are three key items related to DHCP and their packet analysis:
 
     DHCP Discover
         Description: The initial packet sent by a client to find available DHCP servers.
