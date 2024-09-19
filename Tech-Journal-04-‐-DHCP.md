@@ -35,7 +35,7 @@ In this lab, we explore DHCP, a service that automatically assigns IP addresses 
 
         Save and exit vi by pressing Esc, typing :wq, and Enter.
 
-    **Start DHCP Services**
+**Start DHCP Services**
         Use systemctl to start the DHCP service:
 
         systemctl start dhcpd
@@ -51,7 +51,7 @@ In this lab, we explore DHCP, a service that automatically assigns IP addresses 
 
         systemctl enable dhcpd
 
-    **Configure the Firewall**
+**Configure the Firewall**
         Use firewall-cmd to configure the firewall:
         firewall-cmd --add-service=dhcp --permanent
         firewall-cmd --reload
