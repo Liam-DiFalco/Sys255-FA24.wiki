@@ -2,6 +2,8 @@
 
 This lab was a simple instructions to setup and network a non-GUI linux box.
 
+### Instructions
+
 * Starting with a static network setup with nmtui, 
 
 * then adding creating a new sudo user
