@@ -1,8 +1,11 @@
-### Preparing for Assessment
+## Preparing for Assessment
 
 For this tech journal I will be documenting how I will prepare the assessment
 
-Summarizing:
+### Network Diagram
+![image](https://github.com/user-attachments/assets/4c212c93-99aa-442d-9bec-be18c8ad9678)
+
+### Summarizing:
 **Virtual Firewall and Windows 10 Setup**
 
 - Configure pfSense firewall with WAN and LAN interfaces.
