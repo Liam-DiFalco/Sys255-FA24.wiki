@@ -5,3 +5,5 @@
 **[Lab 03 Tech Journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Lab-3-Tech-Journal-%E2%80%9003)**
 
 **[Lab 04 Tech Journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-04-%E2%80%90-DHCP)**
+
+**[Lab 05 Tech Journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-05-%E2%80%90-ADDS)**
