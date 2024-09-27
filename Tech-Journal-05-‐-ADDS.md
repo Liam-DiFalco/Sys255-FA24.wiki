@@ -5,7 +5,7 @@ For this tech journal I will be documenting how I will prepare the assessment
 ### Network Diagram
 
 **liam.local**
-![image](https://github.com/user-attachments/assets/4c212c93-99aa-442d-9bec-be18c8ad9678)
+![image](https://github.com/user-attachments/assets/29a95890-67d0-4a4c-8cca-f2323d14160f)
 
 ### Summarizing:
 **Virtual Firewall and Windows 10 Setup**
