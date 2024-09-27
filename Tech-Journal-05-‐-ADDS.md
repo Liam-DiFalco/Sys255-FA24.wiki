@@ -29,7 +29,7 @@ Summarizing:
 - Test DNS resolution by pinging dhcp01 from wks01.
 - Enable SSH and test remote access from wks01​
 
-Lab 04: DHCP Setup
+DHCP Setup
 
 - SSH into dhcp01 from AD01 using PuTTY or PowerShell SSH.
 - Install DHCP service using yum install dhcp.
