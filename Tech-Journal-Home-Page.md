@@ -1,3 +1,5 @@
+### Labs
+
 **[Lab 01 Tech journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-for-Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)**
 
 **[Lab 02 Tech Journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Lab02-%E2%80%90-AD-DS-and-DNS)**
@@ -7,3 +9,6 @@
 **[Lab 04 Tech Journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-04-%E2%80%90-DHCP)**
 
 **[Lab 05 Tech Journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-05-%E2%80%90-ADDS)**
+
+### Assignments
+
