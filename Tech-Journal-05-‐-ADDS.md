@@ -3,6 +3,8 @@
 For this tech journal I will be documenting how I will prepare the assessment
 
 ### Network Diagram
+
+**liam.local**
 ![image](https://github.com/user-attachments/assets/4c212c93-99aa-442d-9bec-be18c8ad9678)
 
 ### Summarizing:
