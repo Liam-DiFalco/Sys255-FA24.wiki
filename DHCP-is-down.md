@@ -4,7 +4,7 @@
 * Run Command in `PowerShell Add-DHCPServerInDCand` check the output with `Get-DhcpServerInDC`
 ****Output should look like this:
 
-`    IPAddress     DnsName
+    IPAddress     DnsName
     
     ---------     -------
 
