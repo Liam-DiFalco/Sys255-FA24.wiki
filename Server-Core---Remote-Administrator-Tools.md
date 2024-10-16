@@ -17,14 +17,16 @@ Steps:
 
 ***
 
-* **Screenshot showing your successful gpresults**
+**Screenshot showing your successful gpresults**
 
-Here is a gpresult /r that shows that alice is apart of the correct Group and O, and it mapped the S: drive
+* Here is a gpresult /r that shows that alice is apart of the correct Group and O, and it mapped the S: drive
+
 ![image](https://github.com/user-attachments/assets/9da2ab49-c770-453a-9a41-1f37842985f1)
 
-* **Screenshot of the mapped drive**
+**Screenshot of the mapped drive**
 
-Here we can see the drive was mapped on the alice user account
+* Here we can see the drive was mapped on the alice user account
+
 ![image](https://github.com/user-attachments/assets/b1b2a3c8-7ad1-46df-bf92-c74816393a21)
 
 
