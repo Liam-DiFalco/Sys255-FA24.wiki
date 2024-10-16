@@ -10,6 +10,8 @@
 
 **[Lab 05 Tech Journal](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Tech-Journal-05-%E2%80%90-ADDS)**
 
+**[Lab - Server Core / Remote Administrator Tools](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Server-Core---Remote-Administrator-Tools)**
+
 ### Assignments
 
 **[Linux File Permissions](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Linux-File-permissions)**
