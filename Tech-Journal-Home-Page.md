@@ -12,6 +12,8 @@
 
 **[Lab - Server Core / Remote Administrator Tools](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Server-Core---Remote-Administrator-Tools)**
 
+**[Lab - DHCP is Down](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/DHCP-is-down)**
+
 ### Assignments
 
 **[Linux File Permissions](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Linux-File-permissions)**
