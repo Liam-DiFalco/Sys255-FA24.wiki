@@ -5,7 +5,9 @@
 ****Output should look like this:
 
 `    IPAddress     DnsName
+    
     ---------     -------
+
     10.0.5.8      fs01.liam.liam.local`
 
 * Now set the scope by using the command `Add-DhcpServerv4Scope -Name Whateveruwant" -StartRange [Starting IP] -EndRange [Ending IP] -SubnetMask [Subnet]`
