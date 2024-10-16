@@ -8,7 +8,7 @@ Steps:
 
 * Edit the GPO and navigate to User Configuration > Preferences > Windows Settings > Drive Maps
 
-* Create a new mapped drive with the path \\FS01\Sales and drive letter S:
+* Create a new mapped drive with the path \\fs01-liam\Sales and drive letter S:
 
 * Configure item-level targeting to apply the mapped drive to the Sales-Users group
 
