@@ -1,6 +1,6 @@
 Enable DHCP (Core)
 
-    Use PowerShell on fs01-liam and run the command `Install-WindowsFeature DHCP -IncludeManagementTools`
+    Use PowerShell on fs01-liam and run the command Install-WindowsFeature DHCP -IncludeManagementTools
     Run Command in PowerShell Add-DHCPServerInDCand check the output with Get-DhcpServerInDC
     Output should look like this:
     IPAddress     DnsName
