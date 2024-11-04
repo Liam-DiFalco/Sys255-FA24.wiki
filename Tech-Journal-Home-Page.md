@@ -16,7 +16,7 @@
 
 **[Lab - Apache Setup](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Apache-Lab)**
 
-
+**[Lab - Linux Domain Join](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Linux-Domain-Join)**
 
 ### Assignments
 
