@@ -14,7 +14,9 @@
 
 **[Lab - DHCP is Down](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/DHCP-is-down)**
 
-**[Lab - Apache]
+**[Lab - Apache Setup](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Apache-Lab)**
+
+
 
 ### Assignments
 
