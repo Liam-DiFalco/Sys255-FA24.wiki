@@ -14,6 +14,8 @@
 
 **[Lab - DHCP is Down](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/DHCP-is-down)**
 
+**[Lab - Apache]
+
 ### Assignments
 
 **[Linux File Permissions](https://github.com/Liam-DiFalco/Sys255-FA24/wiki/Linux-File-permissions)**
