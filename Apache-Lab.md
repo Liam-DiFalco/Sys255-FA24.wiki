@@ -12,7 +12,7 @@
 
 ```systemctl start httpd```
 
-``systemctl enable httpd```
+```systemctl enable httpd```
 
 * Delete default page in base httpd directory, and create index.html in ```/var/www/html```
 * add your own html code and you are done, you have a working local web server :)
