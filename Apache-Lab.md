@@ -5,6 +5,7 @@
 * Enable ports 80 and 443
  
 ```firewall-cmd --add-port=80/tcp --permanent```
+
 ```firewall-cmd --add-port=443/tcp --permanent```
 
 * Delete default page in base httpd directory, and create index.html in /var/www/html
