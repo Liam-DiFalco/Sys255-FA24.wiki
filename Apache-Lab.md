@@ -9,10 +9,15 @@
 ```firewall-cmd --add-port=443/tcp --permanent```
 
 * Then start the httpd service using systemctl
-* Delete default page in base httpd directory, and create index.html in /var/www/html
+
+```systemctl start httpd```
+
+``systemctl enable httpd```
+
+* Delete default page in base httpd directory, and create index.html in ```/var/www/html```
 * add your own html code and you are done, you have a working local web server :)
 * To add a php page, just install the service ```php``` and restard httpd ```systemctl restart httpd```
-* Then create a .php page in the /var/www/html directory and you are all set. 
+* Then create a .php page in the ```/var/www/html``` directory and you are all set. 
 
 ## Takeaways
 
